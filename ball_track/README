@@ -5,3 +5,14 @@
 ## To run ball_track.py first, you need to install cv2 first
 
 sudo apt-get install python3_opencv
+
+## Human follower (human_follower.py)
+
+Follows a person instead of a red ball, using OpenCV's built-in HOG people detector.
+
+    pip3 install opencv-python   # or: sudo apt-get install python3-opencv
+    python3 human_follower.py                 # run on the car
+    python3 human_follower.py --image a.jpg   # test detection without hardware
+
+The person must be fully visible (HOG needs a full body). Speed is low by default
+(MOTOR_SPEED = 35); test with wheels off the ground first.
